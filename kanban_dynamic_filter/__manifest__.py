@@ -1,6 +1,6 @@
 {
     "name": "Dynamic Kanban Filters",
-    "version": "19.0.1.0.0",
+    "version": "18.0.1.0.0",
     "summary": "Configure dynamic filters for any kanban view",
     "author": "Mihran Thalhath",
     "website": "https://www.mihranthalhath.com",
