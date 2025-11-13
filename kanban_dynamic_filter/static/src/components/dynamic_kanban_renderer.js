@@ -22,7 +22,7 @@ patch(KanbanRenderer.prototype, {
         onMounted(() => {
             if (this.__owl__ && this.__owl__.parent) {
                 const el = this.__owl__.bdom.el;
-                if (el && this.state.filterFields.length > 0) {
+                if (el && this.state?.filterFields?.length > 0) {
                     let container = el.closest(".o_content") || el.parentElement;
                     let filterDiv = container.querySelector(".o_kanban_dynamic_filter_wrapper");
 

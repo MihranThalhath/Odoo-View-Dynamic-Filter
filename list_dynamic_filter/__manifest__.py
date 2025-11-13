@@ -1,6 +1,6 @@
 {
     "name": "Dynamic List Filters",
-    "version": "19.0.1.0.0",
+    "version": "19.0.1.0.1",
     "summary": "Configure dynamic filters for any list view",
     "author": "Mihran Thalhath",
     "website": "https://www.mihranthalhath.com",
