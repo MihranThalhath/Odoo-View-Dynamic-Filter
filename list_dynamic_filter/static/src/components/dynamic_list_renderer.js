@@ -59,10 +59,11 @@ patch(ListRenderer.prototype, {
     },
 
     async _loadFilterConfig() {
-        const viewId = this.state.viewId;
+        if (this.controls.length > 1) return;
+        const viewId = this.env.config.viewId;
         if (!viewId) return;
         const modelName = await this.orm.call("list.filter.config", "action_get_model_name_from_list_view_id", [
-            viewId,
+            viewId
         ]);
         if (!modelName) return;
 
